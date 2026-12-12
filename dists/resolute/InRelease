@@ -1,0 +1,31 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: Dusk
+Label: Dusk
+Suite: resolute
+Codename: resolute
+Version: 26.04
+Date: Sat, 12 Dec 2026 08:14:30 UTC
+Architectures: amd64
+Components: main
+Description: Dusk packages for DuskOS
+MD5Sum:
+ 265c1c8c5b2955d41cd7a8197a023eb7 31385 main/binary-amd64/Packages
+ 2120723326fac1d9da0a93c8403baa42 10897 main/binary-amd64/Packages.gz
+ 70674e7cc45cfa503730e1faac38c6ba 132 main/binary-amd64/Release
+SHA1:
+ 45b2281d6e431e4a3422f4a8b0dd43fd9ad479fe 31385 main/binary-amd64/Packages
+ 9324cd209e6c610436f43e0294929d855e24f9af 10897 main/binary-amd64/Packages.gz
+ 214884a4ca0551fc24a93afe2cf1bdd6cbe726b7 132 main/binary-amd64/Release
+SHA256:
+ 2edfbed237e75a61a3fd0eee7a68c4c5b76924623f3130dcf8b7b67bb3076056 31385 main/binary-amd64/Packages
+ 184513975f0151e7367006e08e4358fc3c694a2e67aed49e2658ca33e8f7e8a0 10897 main/binary-amd64/Packages.gz
+ a6b73faffba53c931b84d2e6ad06381b11852e3621e27c9555575462eaa29458 132 main/binary-amd64/Release
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQRau+ArJRE1e3+alEvLaiZ431aDhgUCax0CZwAKCRDLaiZ431aD
+hkE6AQC8lhymyCK1Wuzm/CK18/NcoXD1rANgTJJ3s9SEp9KlvQEAvkD25e5uBZbs
+ERuXSLRRcdDUuSBT28GJ5HEbnEgiNA8=
+=GpWR
+-----END PGP SIGNATURE-----

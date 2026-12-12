@@ -1,0 +1,21 @@
+Origin: Dusk
+Label: Dusk
+Suite: stonking
+Codename: stonking
+Version: 26.10
+Date: Sat, 12 Dec 2026 08:14:40 UTC
+Architectures: amd64
+Components: main
+Description: Dusk packages for DuskOS
+MD5Sum:
+ 88f8c31740c2792082908f4e95700be2 31564 main/binary-amd64/Packages
+ ab1d475900476e2f5260756ed01b3cce 10947 main/binary-amd64/Packages.gz
+ c88767510f62c085273d80fb950a3481 132 main/binary-amd64/Release
+SHA1:
+ c56169c4e9386d5ad759b13247af4d46db32e130 31564 main/binary-amd64/Packages
+ 1edb9b114c14c9596caf0bf368a0831f02581695 10947 main/binary-amd64/Packages.gz
+ e1f915c2bb53fcc316f00599b5874bd7b47c9187 132 main/binary-amd64/Release
+SHA256:
+ 2da4542e7b516189e1aa984662ba81db526ff27ec3b13ff0c6791f788ae9b945 31564 main/binary-amd64/Packages
+ 85aacc404b316e56e11e1d0537abf6a2fefd98db98d2298dca630bc94813dbea 10947 main/binary-amd64/Packages.gz
+ 280cd35ea0723c41f2f5badc367cbe895f80e05df34abe3d7a568a3a8fad6ed3 132 main/binary-amd64/Release
